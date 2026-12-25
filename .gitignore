@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+*.zip
+data/X.npy
+data/user_samples.npz
+models/live_model_user.joblib
+screenshot_*.png
+.guide_seen

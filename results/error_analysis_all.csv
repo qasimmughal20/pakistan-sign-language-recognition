@@ -1,0 +1,17 @@
+sample_id,source,true,predicted,empty_frame_ratio
+MP_Data/assalam-o-alaikum/12,MP_Data,assalam-o-alaikum,goodmorning,0.083
+MP_Data/bring/38,MP_Data,bring,bench,0.15
+MP_Data_mobile/shampoo/13,MP_Data_mobile,shampoo,bench,0.4
+MP_Data/bench/42,MP_Data,bench,generator,0.583
+MP_Data_mobile/airplane/13,MP_Data_mobile,airplane,bench,0.283
+MP_Data/thankyou/12,MP_Data,thankyou,bench,0.033
+MP_Data/bald/4,MP_Data,bald,donttouch,0.133
+MP_Data/bench/3,MP_Data,bench,dog,0.4
+MP_Data/shower/6,MP_Data,shower,sunglasses,0.567
+MP_Data/we/41,MP_Data,we,ihaveacomplaint,0.467
+MP_Data/both/41,MP_Data,both,color_pencils,0.333
+MP_Data/you/2,MP_Data,you,bald,0.767
+MP_Data/bench/2,MP_Data,bench,peacock,0.267
+MP_Data/bench/41,MP_Data,bench,lifejacket,0.5
+MP_Data/bench/1,MP_Data,bench,peacock,0.183
+MP_Data/beak/0,MP_Data,beak,facelotion,0.017

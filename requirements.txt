@@ -1,0 +1,13 @@
+# PSL Live - use Python 3.11 (MediaPipe 0.10.14 has no wheels for 3.13/3.14)
+mediapipe==0.10.14        # also installs opencv-contrib-python and numpy
+scikit-learn==1.9.1       # the models in models/ were saved with exactly this version
+joblib
+numpy
+pillow                    # text rendering of the interface
+
+# Only needed to re-run the original training script (psl_code.py):
+pandas
+matplotlib
+
+# Optional: speak the recognised words (python psl_live.py --speak)
+# pyttsx3

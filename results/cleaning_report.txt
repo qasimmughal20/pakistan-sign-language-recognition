@@ -1,0 +1,23 @@
+=== VALIDATION ===
+Raw shape: (4374, 60, 126) (samples, frames, features); classes: 65
+Removing 33 samples of non-sign labels ['test_word']
+NaN/inf samples: 0
+Completely empty samples: 51
+Samples with >80% empty frames: 72
+Exact duplicates among non-empty samples: 0 (with different label = label error: 0)
+
+=== CLEANING ===
+Removing 72 samples, keeping 4269
+Removing 6 samples from classes with < 10 samples
+Clean shape: (4263, 60, 126), classes: 61
+
+=== EDA ===
+Class sizes: min=68, max=70, imbalance=1.03
+  -> majority-class baseline accuracy ~ 0.016. Classes are fairly balanced.
+Samples per source: {'MP_Data': 3045, 'MP_Data_mobile': 1218}
+Samples with any empty frame: 91.4%
+  mean empty ratio [MP_Data]: 0.240
+  mean empty ratio [MP_Data_mobile]: 0.226
+Non-zero values: range -0.516..1.257, mean 0.320, std 0.285
+Fig 5: same sign repeated -> similar curves; different signs -> different shapes.
+Fig 7: clear clusters -> separable classes; heavy overlap -> harder problem.
