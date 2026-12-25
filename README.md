@@ -10,7 +10,6 @@ camera -> MediaPipe Holistic (126 numbers/frame) -> sign start/end detection -> 
 
 ## Run (Windows, Python 3.11)
 ```bat
-cd Main
 py -3.11 -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
